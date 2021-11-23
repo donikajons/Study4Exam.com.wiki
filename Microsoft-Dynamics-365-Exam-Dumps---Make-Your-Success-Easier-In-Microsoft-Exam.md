@@ -1,6 +1,6 @@
 
 
-<p style="text-align: justify;">Our team of Microsoft Experts consists of individuals dedicated to assisting you to ace the Microsoft MB-340 exam. Designed with so much care, the <strong><a href="https://www.study4exam.com/microsoft/Dynamics 365">Microsoft  Dynamics 365  Exam Dumps</a></strong> are here to help you learn the key topics effectively, understand the strengths and weaknesses, and, more importantly, enjoy your learning process.</p>
+<p style="text-align: justify;">Our team of Microsoft Experts consists of individuals dedicated to assisting you to ace the Microsoft MB-340 exam. Designed with so much care, the <strong><a href="https://www.study4exam.com/microsoft/Dynamics-365">Microsoft  Dynamics 365  Exam Dumps</a></strong> are here to help you learn the key topics effectively, understand the strengths and weaknesses, and, more importantly, enjoy your learning process.</p>
 
 <p style="text-align: center;"><span style="color:#16a085;"><strong>Let’s see how these dumps can help you prepare for the Microsoft Dynamics 365 Certification Exam!</strong></span></p>
 
